@@ -275,6 +275,11 @@ export default async function LeaderboardPage({
               Play Quizzes
             </Link>
 
+            <div className="flex justify-center mb-10 ">
+
+              <img className='w-[250px] rounded-[5px]' src="/images/dra-presents.png" alt="" />
+            </div>
+
             <div className="text-center mb-8">
               <h1 className="text-3xl sm:text-5xl font-black text-[#10145C] tracking-tight mb-2">
                 {settings.heading}
@@ -293,11 +298,10 @@ export default async function LeaderboardPage({
                       <Link
                         key={t.id}
                         href={`/leaderboard?tab=${t.id}`}
-                        className={`inline-flex items-center gap-2 whitespace-nowrap rounded-full px-4 py-2 text-xs font-bold transition sm:px-6 sm:text-sm ${
-                          isActive
-                            ? 'bg-gradient-to-r from-[#6D20FF] to-[#8a4fff] text-white shadow-md shadow-purple-500/30'
-                            : 'text-slate-600 hover:bg-purple-50'
-                        }`}
+                        className={`inline-flex items-center gap-2 whitespace-nowrap rounded-full px-4 py-2 text-xs font-bold transition sm:px-6 sm:text-sm ${isActive
+                          ? 'bg-gradient-to-r from-[#6D20FF] to-[#8a4fff] text-white shadow-md shadow-purple-500/30'
+                          : 'text-slate-600 hover:bg-purple-50'
+                          }`}
                       >
                         <Icon className="h-4 w-4" />
                         {t.label}
@@ -403,9 +407,8 @@ export default async function LeaderboardPage({
                   <Link
                     href={pageHref(Math.max(1, pageParam - 1))}
                     aria-disabled={pageParam <= 1}
-                    className={`w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-50 transition ${
-                      pageParam <= 1 ? 'pointer-events-none opacity-40' : ''
-                    }`}
+                    className={`w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-50 transition ${pageParam <= 1 ? 'pointer-events-none opacity-40' : ''
+                      }`}
                   >
                     ←
                   </Link>
@@ -417,9 +420,8 @@ export default async function LeaderboardPage({
                   <Link
                     href={pageHref(Math.min(totalPages, pageParam + 1))}
                     aria-disabled={pageParam >= totalPages}
-                    className={`w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-50 transition ${
-                      pageParam >= totalPages ? 'pointer-events-none opacity-40' : ''
-                    }`}
+                    className={`w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-50 transition ${pageParam >= totalPages ? 'pointer-events-none opacity-40' : ''
+                      }`}
                   >
                     →
                   </Link>

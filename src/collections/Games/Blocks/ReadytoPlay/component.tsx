@@ -86,16 +86,16 @@ export default function TriviaAuthComponent({
 
       <div className="text-center mb-10 relative z-10 flex flex-col items-center">
         {/* Top Badge/Subheading */}
-        <p className="text-[18px] font-extrabold  uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a] mb-0">
+        <h2 className="text-[18px] font-extrabold  uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a] mb-0">
           {topSubtitle || 'READY TO PLAY'}
-        </p>
+        </h2>
 
         {/* Main Heading with Side Sparkles/Dashes */}
         <div className="relative inline-flex items-center justify-center my-2 headingggtexxt">
           {/* Gradient Title */}
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a] px-2 py-1">
+          <h3 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a] px-2 py-1">
             {mainTitle || 'Trivia?'} {highlightText}
-          </h2>
+          </h3>
         </div>
 
         {/* Subtitle Description */}
@@ -132,9 +132,9 @@ export default function TriviaAuthComponent({
                 <path d="M8 5v14l11-7z" />
               </svg>
             </div>
-            <h3 className="text-2xl sm:text-3xl font-black text-[#0f172a] mb-3">
+            <h4 className="text-2xl sm:text-3xl font-black text-[#0f172a] mb-3">
               You&lsquo;re All Set to Play!
-            </h3>
+            </h4>
             <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-8 max-w-md mx-auto">
               Your session is active. Jump straight into the action, beat your high scores, and
               climb the Chennai leaderboard.
@@ -183,11 +183,10 @@ export default function TriviaAuthComponent({
                     ease: [0.16, 1, 0.3, 1], // AOS signature ease-out-expo curve
                     delay: idx * 0.15, // Staggered entry delay
                   }}
-                  className={`newsectionnssstrivia rounded-[32px] p-8 sm:p-10 flex flex-col items-center text-center shadow-xl shadow-purple-500/5 backdrop-blur-md transition-transform duration-300 hover:-translate-y-1 ${
-                    isCream
-                      ? 'bg-[#fdfbf7]/90 border border-[#f5efe6]'
-                      : 'bg-white/90 border border-white'
-                  }`}
+                  className={`newsectionnssstrivia rounded-[32px] p-8 sm:p-10 flex flex-col items-center text-center shadow-xl shadow-purple-500/5 backdrop-blur-md transition-transform duration-300 hover:-translate-y-1 ${isCream
+                    ? 'bg-[#fdfbf7]/90 border border-[#f5efe6]'
+                    : 'bg-white/90 border border-white'
+                    }`}
                 >
                   {/* <div className="flex gap-8"> */}
                   {/* Card Icon */}
@@ -225,7 +224,7 @@ export default function TriviaAuthComponent({
 
                   {/* Title & Description */}
                   <div className="flex flex-col justify-start items-center">
-                    <h3 className="text-2xl font-bold text-[#111827] mb-3">{card.title}</h3>
+                    <h4 className="text-2xl font-bold text-[#111827] mb-3">{card.title}</h4>
                     <p className="text-gray-500 text-center text-sm leading-relaxed paragraphfont mb-6 max-w-xs min-h-[48px]">
                       {card.description}
                     </p>

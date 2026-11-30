@@ -123,16 +123,16 @@ export default function HowItWorksComponent({
 
       <div className="text-center mb-10 relative z-10 flex flex-col items-center">
         {/* Top Badge/Subheading */}
-        <p className="text-[18px] font-extrabold  uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#fff] via-[#fff] to-[#fff] mb-0">
+        <h2 className="text-[18px] font-extrabold  uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#fff] via-[#fff] to-[#fff] mb-0">
           {topSubtitle || 'READY TO PLAY'}
-        </p>
+        </h2>
 
         {/* Main Heading with Side Sparkles/Dashes */}
         <div className="relative inline-flex items-center justify-center my-2 headingggtexxt">
           {/* Gradient Title */}
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#fff] via-[#fff] to-[#fff] px-2 py-1">
+          <h3 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#fff] via-[#fff] to-[#fff] px-2 py-1">
             {mainTitle || 'Trivia?'} {highlightText}
-          </h2>
+          </h3>
         </div>
 
         {/* Subtitle Description */}
@@ -176,7 +176,7 @@ export default function HowItWorksComponent({
               </div>
 
               {/* Content */}
-              <h3 className="text-xl font-semibold text-[#fff] mb-3">{step.title}</h3>
+              <h4 className="text-xl font-semibold text-[#fff] mb-3">{step.title}</h4>
               <div>
                 <p className="text-[#fff] text-xs sm:text-sm leading-relaxed paragraphfont">
                   {step.description}

@@ -45,14 +45,14 @@ export const OurPartners: React.FC<OurPartnersProps> = ({
                         {/* Section Heading */}
                         <div className="mx-auto mb-13 max-w-3xl text-center">
                             {/* <p className='text-[18px] font-extrabold uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a] mb-0'> */}
-                            <p className="inline-block text-[18px] font-extrabold uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] from-[15%] via-[#7000ff] via-[55%] to-[#ff007a] to-[95%] mb-0">
+                            <h2 className="inline-block text-[18px] font-extrabold uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] from-[15%] via-[#7000ff] via-[55%] to-[#ff007a] to-[95%] mb-0">
 
-                                CHENZ QUIZ</p>
+                                CHENZ QUIZ</h2>
                             <div className="mb-10 text-center">
                                 {/* <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a] px-2 py-1"> */}
-                                <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] from-[15%] via-[#7000ff] via-[45%] to-[#ff007a] to-[95%] px-2 py-1">
+                                <h3 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] from-[15%] via-[#7000ff] via-[45%] to-[#ff007a] to-[95%] px-2 py-1">
                                     {heading}
-                                </h2>
+                                </h3>
                             </div>
                         </div>
 

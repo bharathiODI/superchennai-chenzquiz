@@ -90,13 +90,13 @@ export default function QuizRewardsComponent({
     >
       <div className="relative z-10 mx-auto mb-10 text-center">
         {eyebrow && (
-          <p className="mb-1 text-[18px] font-extrabold uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a]">
+          <h2 className="mb-1 text-[18px] font-extrabold uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a]">
             {eyebrow}
-          </p>
+          </h2>
         )}
-        <h2 className="text-3xl font-black tracking-tight text-[#1E1B9B] sm:text-4xl md:text-5xl">
+        <h3 className="text-3xl font-black tracking-tight text-[#1E1B9B] sm:text-4xl md:text-5xl">
           {title}
-        </h2>
+        </h3>
         {subtitle && <p className="mt-2 text-base font-semibold text-slate-600 sm:text-lg">{subtitle}</p>}
       </div>
 
@@ -116,7 +116,7 @@ export default function QuizRewardsComponent({
               <ClipboardList className="h-10 w-10" />
             </div>
           )}
-          <h3 className="mb-3 text-2xl font-black leading-tight text-[#0f172a]">{left.title}</h3>
+          <h4 className="mb-3 text-2xl font-black leading-tight text-[#0f172a]">{left.title}</h4>
           <p className="mb-5 max-w-xs text-sm leading-relaxed text-slate-600">{left.description}</p>
 
           <div
@@ -155,7 +155,7 @@ export default function QuizRewardsComponent({
               </div>
             </div>
           )}
-          <h3 className="mb-3 text-2xl font-black leading-tight text-[#0f172a]">{right.title}</h3>
+          <h4 className="mb-3 text-2xl font-black leading-tight text-[#0f172a]">{right.title}</h4>
           <p className="mb-5 max-w-xs text-sm leading-relaxed text-slate-600">{right.description}</p>
 
           {right.voucher ? (

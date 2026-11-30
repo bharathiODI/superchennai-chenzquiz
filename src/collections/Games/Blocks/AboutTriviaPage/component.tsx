@@ -117,9 +117,9 @@ export default function AboutTriviaComponent({
           </div>
 
           {/* Gradient Title */}
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a] px-0 py-0">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#03045e] via-[#7000ff] to-[#ff007a] px-0 py-0">
             {highlightText || 'Trivia?'}
-          </h2>
+          </h1>
 
           {/* Right Decorative Dashes */}
           <div className="hidden sm:flex flex-col gap-1.5 absolute -right-12 md:-right-16 top-1/2 -translate-y-1/2">
@@ -130,9 +130,9 @@ export default function AboutTriviaComponent({
         </div>
 
         {/* Subtitle Description */}
-        <p className="text-gray-600 mt-2 font-medium text-base sm:text-lg">
+        <h2 className="text-gray-600 mt-2 font-medium text-base sm:text-lg">
           {subDescription || 'Join the Chenz Quiz community.'}
-        </p>
+        </h2>
       </div>
 
       {/* Main Grid Section */}
